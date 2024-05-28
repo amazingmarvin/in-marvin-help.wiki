@@ -1,0 +1,1 @@
+Click the light bulb at the bottom right of Marvin to open Frequently Asked Questions, Tips, and Resources that are relevant to where you are in Marvin. The content shown there is populated by this wiki.
